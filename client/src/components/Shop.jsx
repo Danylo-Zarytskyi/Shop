@@ -77,6 +77,9 @@ export default function Shop() {
     localStorage.setItem("cart", JSON.stringify(cart));
   }, [cart]);
 
+  const clearCart = () => {
+    setCart([]);
+  };
   return (
     <div
       id="catalog"
@@ -95,6 +98,7 @@ export default function Shop() {
         total={total}
         onQty={changeQty}
         onRemove={removeFromCart}
+        onOrder={clearCart}
       />
     </div>
   );
