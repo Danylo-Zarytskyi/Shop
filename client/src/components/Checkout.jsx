@@ -12,7 +12,6 @@ export default function Checkout({ total, onOrder }) {
       alert("Введіть ім'я");
       return;
     }
-    console.log(form, total);
     onOrder();
   };
 
